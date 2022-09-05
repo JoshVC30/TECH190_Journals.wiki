@@ -1,5 +1,3 @@
-Journal Entry 1
-
 What have you learned from watching recent development in game & simulation development?
 I researched Unreal Engine 5's Nanite. Nanite makes objects in the foreground have higher poly counts than the objects in the background. This makes it so that developers can feel free to put as many hi-def objects as the want and not have to worry about storage or memory because the software will  constantly be adjusting poly counts to be as efficient as possible while still keeping a high quality image for the player. This feature truly revolutionizes game development because it makes mundane tasks like having to make low-poly models for far away objects and switching them out when the player gets close a thing of the past.
 
