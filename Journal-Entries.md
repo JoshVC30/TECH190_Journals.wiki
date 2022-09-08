@@ -1,0 +1,12 @@
+Journal Entry 1, 9/1/22, Joshua Vazquez Correa
+
+What have you learned from watching recent development in game & simulation development?
+* I researched Unreal Engine 5's Nanite. Nanite makes objects in the foreground have higher poly counts than the objects in the background. This makes it so that developers can feel free to put as many hi-def objects as the want and not have to worry about storage or memory because the software will  constantly be adjusting poly counts to be as efficient as possible while still keeping a high quality image for the player. This feature truly revolutionizes game development because it makes mundane tasks like having to make low-poly models for far away objects and switching them out when the player gets close a thing of the past.
+
+https://logicsimplified.com/newgames/unreal-5-nanite-and-lumen-technology-for-next-gen-games/
+
+What have you learned on Unity?
+* I wanted to learn how to use Unity so I searched up a tutorial on how to do simple 2d player movements like going side to side and jumping. After finishing the first tutorial I learned how to code the movements, how to create 2D objects, as well as basic knowledge of the Unity UI.
+
+What issues you encountered and how can we addressed them?
+* Some issues came up while working on this. One was that for some reason Visual Studios was not connecting to Unity, but turns out I needed to go into the edit tab in Unity and set the proper Visual Studios version and it got fixed. Another issue I came across was that when I coded the player to move left and right it didn't work for some reason when I played it, but turns out I just needed to change a value that was preset to zero in the Unity Inspector and I was able to move and jump.
