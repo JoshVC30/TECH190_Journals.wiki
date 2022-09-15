@@ -1,4 +1,6 @@
-Joshua Vazquez, 9/15/2022, Assignment 1
+Joshua Vazquez Correa, 9/15/2022, Assignment 1
+
+Group: Me, Joseph Liu
 
 Game: Moon Tower
 
