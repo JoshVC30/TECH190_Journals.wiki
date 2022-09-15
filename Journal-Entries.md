@@ -19,9 +19,14 @@ Journal Entry 2, 9/8/2022, Joshua Vazquez Correa
 What have you learned from watching recent development in game & simulation development?
 * 
 
+https://www.theverge.com/2022/8/11/23301875/google-search-results-launch-stadia-geforce-now-xcloud-luna-cloud-gaming
+
 What have you learned on Unity?
-* While playing with the character I made I wasn't really 
+* While playing with the character I made I wasn't really happy with the camera being stationary, so I decided to learn how to make it so that the camera follows the character. After following a tutorial I figured out how to make the camera follow the character by using a camera script with c#. I also found out about a unity package called Cinemachine and I intend to learn about that and work with it in the actual game.
+
 https://www.youtube.com/watch?v=_QnPY6hw8pA&t=522s
 
 What issues you encountered and how can we addressed them?
-* 
+* One issue I came across was that in the video tutorial the way the person made it the camera is supposed to have a slight smooth delay, but for some reason in my implementation the camera had no delay and only followed the characters exact spot. I went over the whole video multiple times and did everything as the tutorial did but nothing fixed the issue. This is why when I found out about Cinemachine and it was way more convenient because it didn't involve  scripting so I decided to work with that camera package instead.
+
+
