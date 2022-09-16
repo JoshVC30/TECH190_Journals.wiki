@@ -14,14 +14,13 @@ What issues you encountered and how can we addressed them?
 * Some issues came up while working on this. One was that for some reason Visual Studios was not connecting to Unity, but turns out I needed to go into the edit tab in Unity and set the proper Visual Studios version and it got fixed. Another issue I came across was that when I coded the player to move left and right it didn't work for some reason when I played it, but turns out I just needed to change a value that was preset to zero in the Unity Inspector and I was able to move and jump.
 
 
-
-
 Journal Entry 2, 9/8/2022, Joshua Vazquez Correa
 
 What have you learned from watching recent development in game & simulation development?
-* 
+* The newest trend in game purchasing is game subscription services.
 
-https://www.theverge.com/2022/8/11/23301875/google-search-results-launch-stadia-geforce-now-xcloud-luna-cloud-gaming
+https://entertainment-focus.com/2022/06/06/why-are-subscription-services-popular-in-the-gaming-industry/
+
 
 What have you learned on Unity?
 * While playing with the character I made I wasn't really happy with the camera being stationary, so I decided to learn how to make it so that the camera follows the character. After following a tutorial I figured out how to make the camera follow the character by using a camera script with c#. I also found out about a unity package called Cinemachine and I intend to learn about that and work with it in the actual game.
