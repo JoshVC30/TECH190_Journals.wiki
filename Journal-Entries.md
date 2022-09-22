@@ -17,7 +17,8 @@ What issues you encountered and how can we addressed them?
 Journal Entry 2, 9/8/2022, Joshua Vazquez Correa
 
 What have you learned from watching recent development in game & simulation development?
-* The newest trend in game purchasing is game subscription services. Just like Netflix or Disney+, a number of companies have adopted that model where by making a monthly payment you are able to download and play as many games as you want from their library. Some of the most popular and successful platforms are Microsoft's XBOX GamePass, Sony's PlayStation Now, and EA Access.
+* The newest trend in game purchasing is game subscription services. Just like Netflix or Disney+, a number of companies have adopted that model where by making a monthly payment you are able to download and play as many games as you want from their library. Some of the most popular and successful platforms are Microsoft's XBOX GamePass, Sony's PlayStation Now, and EA Access. Some companies go about this subscription model slightly different and offer different services on top of being able to play from their games. For example Nintendo Switch Online has a similar monthly subscription service, but within that service they include access to their online services and retro games. 
+This is great for the consumer because not everyone is able to afford every game they would wanna play, but with this subscription service model for a single monthly payment you are given access to hundreds of games that you can play and try them out whenever you like.
 
 https://entertainment-focus.com/2022/06/06/why-are-subscription-services-popular-in-the-gaming-industry/
 
