@@ -13,7 +13,7 @@ https://www.youtube.com/watch?v=TcranVQUQ5U&list=PLBJrDiVI22pwnj34vY-2gYk9ci0jtQ
 What issues you encountered and how can we addressed them?
 * Some issues came up while working on this. One was that for some reason Visual Studios was not connecting to Unity, but turns out I needed to go into the edit tab in Unity and set the proper Visual Studios version and it got fixed. Another issue I came across was that when I coded the player to move left and right it didn't work for some reason when I played it, but turns out I just needed to change a value that was preset to zero in the Unity Inspector and I was able to move and jump.
 
-____________________________________________________________________________________
+__
 
 Journal Entry 2, 9/8/2022, Joshua Vazquez Correa
 
