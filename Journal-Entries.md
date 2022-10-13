@@ -23,7 +23,6 @@ This is great for the consumer because not everyone is able to afford every game
 
 https://entertainment-focus.com/2022/06/06/why-are-subscription-services-popular-in-the-gaming-industry/
 
-
 What have you learned on Unity?
 * While playing with the character I made I wasn't really happy with the camera being stationary, so I decided to learn how to make it so that the camera follows the character. After following a tutorial I figured out how to make the camera follow the character by using a camera script with c#. I also found out about a unity package called Cinemachine and I intend to learn about that and work with it in the actual game.
 
@@ -37,13 +36,15 @@ ______________
 Journal Entry 3, 9/15/2022, Joshua Vazquez Correa
 
 What have you learned from watching recent development in game & simulation development?
-•	cloud gaming
+* cloud gaming
 
 https://www.theverge.com/2022/8/11/23301875/google-search-results-launch-stadia-geforce-now-xcloud-luna-cloud-gaming
 
 What have you learned on Unity?
-* One thing that I learned about while working on my game was how to implement enemy AI path finding.
+* One thing that I learned about while working on my game was how to implement enemy AI 2d pathfinding. For my game I wanted to include an enemy that would constantly follow the player and attack the player if they got close. In order to figure out how to do this I found a tutorial for 2d pathfinding on YouTube.
+
+https://www.youtube.com/watch?v=jvtFUfJ6CP8&list=PLBJrDiVI22pwnj34vY-2gYk9ci0jtQfKW&index=6&t=614s
 
 What issues you encountered and how can we address them?
-*Some issues I encountered while working on this is that the enemy sprite would spin every time it would collide with the character from certain angles, and it was also colliding with the character, and I didn’t want any of this to happen I just wanted it to be able to go through the player not stop. In order to fix these issues, I found out that there are toggles in the inspector that can turn on and off collision and can lock rotations in certain axes for the actor. After I changed those, the issues were fixed and it worked as expected.
+* Some issues I encountered while working on this is that the enemy sprite would spin every time it would collide with the character from certain angles, and it was also colliding with the character, and I didn’t want any of this to happen I just wanted it to be able to go through the player not stop. In order to fix these issues, I found out that there are toggles in the inspector that can turn on and off collision and can lock rotations in certain axes for the actor. After I changed those, the issues were fixed and it worked as expected.
 
