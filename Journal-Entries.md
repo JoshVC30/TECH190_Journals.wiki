@@ -53,7 +53,7 @@ ___________
 Journal Entry 4, 9/22/2022, Joshua Vazquez Correa
 
 What have you learned from watching recent development in game & simulation development?
-* 
+* wdjh
 
 What have you learned on Unity?
 *
