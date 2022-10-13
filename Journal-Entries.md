@@ -36,7 +36,7 @@ ______________
 Journal Entry 3, 9/15/2022, Joshua Vazquez Correa
 
 What have you learned from watching recent development in game & simulation development?
-* Cloud gaming is the next
+* Cloud gaming is the next big thing in gaming. With cloud gaming it’s similar to a streaming service but with an added benefit of not needing to download the games you want to play. As long as you have access to a stable internet connection you can stream any game from a library on any device no matter how powerful it is because it is being rendered in the cloud. Major companies like Google, Microsoft, and Sony are getting involved in this.
 
 https://www.theverge.com/2022/8/11/23301875/google-search-results-launch-stadia-geforce-now-xcloud-luna-cloud-gaming
 
