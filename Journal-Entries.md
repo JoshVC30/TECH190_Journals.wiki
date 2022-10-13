@@ -36,12 +36,12 @@ ______________
 Journal Entry 3, 9/15/2022, Joshua Vazquez Correa
 
 What have you learned from watching recent development in game & simulation development?
-* cloud gaming
+* Cloud gaming is the next
 
 https://www.theverge.com/2022/8/11/23301875/google-search-results-launch-stadia-geforce-now-xcloud-luna-cloud-gaming
 
 What have you learned on Unity?
-* One thing that I learned about while working on my game was how to implement enemy AI 2d pathfinding. For my game I wanted to include an enemy that would constantly follow the player and attack the player if they got close. In order to figure out how to do this I found a tutorial for 2d pathfinding on YouTube.
+* One thing that I learned about while working on my game was how to implement enemy AI 2d pathfinding. For my game I wanted to include an enemy that would constantly follow the player and attack the player if they got close. In order to figure out how to do this I found a tutorial for 2d pathfinding on YouTube. First, I downloaded a unity package called Astar Pathfinding that makes the process a lot easier. This package basically does most of the work for you because all you have to do is set the enemy sprite and set a target (the player) and once you hit play the enemy starts to follow. Although, it doesn’t affect how the enemy sprite interacts, so next I needed to add a script that makes it so that the sprite flips every time it changes directions, so it always faces the player. After that I had an enemy that would fly around and constantly follows the player.
 
 https://www.youtube.com/watch?v=jvtFUfJ6CP8&list=PLBJrDiVI22pwnj34vY-2gYk9ci0jtQfKW&index=6&t=614s
 
