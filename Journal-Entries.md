@@ -32,4 +32,18 @@ https://www.youtube.com/watch?v=_QnPY6hw8pA&t=522s
 What issues you encountered and how can we addressed them?
 * One issue I came across was that in the video tutorial the way the person made it the camera is supposed to have a slight smooth delay, but for some reason in my implementation the camera had no delay and only followed the characters exact spot. I went over the whole video multiple times and did everything as the tutorial did but nothing fixed the issue. This is why when I found out about Cinemachine and it was way more convenient because it didn't involve  scripting so I decided to work with that camera package instead.
 
+______________
+
+Journal Entry 3, 9/15/2022, Joshua Vazquez Correa
+
+What have you learned from watching recent development in game & simulation development?
+•	cloud gaming
+
+https://www.theverge.com/2022/8/11/23301875/google-search-results-launch-stadia-geforce-now-xcloud-luna-cloud-gaming
+
+What have you learned on Unity?
+* One thing that I learned about while working on my game was how to implement enemy AI path finding.
+
+What issues you encountered and how can we address them?
+*Some issues I encountered while working on this is that the enemy sprite would spin every time it would collide with the character from certain angles, and it was also colliding with the character, and I didn’t want any of this to happen I just wanted it to be able to go through the player not stop. In order to fix these issues, I found out that there are toggles in the inspector that can turn on and off collision and can lock rotations in certain axes for the actor. After I changed those, the issues were fixed and it worked as expected.
 
