@@ -48,3 +48,67 @@ https://www.youtube.com/watch?v=jvtFUfJ6CP8&list=PLBJrDiVI22pwnj34vY-2gYk9ci0jtQ
 What issues you encountered and how can we address them?
 * Some issues I encountered while working on this is that the enemy sprite would spin every time it would collide with the character from certain angles, and it was also colliding with the character, and I didn’t want any of this to happen I just wanted it to be able to go through the player not stop. In order to fix these issues, I found out that there are toggles in the inspector that can turn on and off collision and can lock rotations in certain axes for the actor. After I changed those, the issues were fixed and it worked as expected.
 
+___________
+
+Journal Entry 4, 9/22/2022, Joshua Vazquez Correa
+
+What have you learned from watching recent development in game & simulation development?
+* 
+
+What have you learned on Unity?
+*
+
+What issues you encountered and how can we address them?
+* 
+
+___________
+
+Journal Entry 5, 9/29/2022, Joshua Vazquez Correa
+
+What have you learned from watching recent development in game & simulation development?
+* 
+
+What have you learned on Unity?
+*
+
+What issues you encountered and how can we address them?
+* 
+
+___________
+
+Journal Entry 6, 10/6/2022, Joshua Vazquez Correa
+
+What have you learned from watching recent development in game & simulation development?
+* 
+
+What have you learned on Unity?
+*
+
+What issues you encountered and how can we address them?
+* 
+
+___________
+
+Journal Entry 7, 10/13/2022, Joshua Vazquez Correa
+
+What have you learned from watching recent development in game & simulation development?
+* 
+
+What have you learned on Unity?
+*
+
+What issues you encountered and how can we address them?
+* 
+
+____________
+
+Journal Entry 8, 10/20/2022, Joshua Vazquez Correa
+
+What have you learned from watching recent development in game & simulation development?
+* 
+
+What have you learned on Unity?
+*
+
+What issues you encountered and how can we address them?
+* 
