@@ -92,25 +92,25 @@ What have you learned from watching recent development in game & simulation deve
 https://developer.nvidia.com/rtx/dlss
 
 What have you learned on Unity?
-*
+* The Toys to Life model was one of the biggest innovations and gimmicks in game development back in the 2010s. These types of games would release with physical toys or figurines that are sold separately and with them you can safe data, get in-game content, or play as that certain character. These toys would use NFC (near field communication), RFID (radio frequency identification), or image recognition to interact with the game and gain access to the toy’s content. Some the biggest franchises and games for toys to life are Skylanders, Disney Infinity, Lego Dimensions, and many more. Although, probably due to demand for these types of games being so low, most if not all these games have been discontinued, with Nintendo Amiibo being an exception. With Amiibo, Nintendo wanted to make it so that the Amiibo would work in multiple games and doesn’t contain too content that wouldn’t be otherwise attained through normal means. This and their status as collectibles is probably the reason why Amiibo are still popular and are still being released.
+
+https://en.wikipedia.org/wiki/Toys-to-life#Beyblade_Burst_(2016-present)
 
 What issues you encountered and how can we address them?
-* 
+* I didn’t encounter any issues while implementing this and it was actually quite fun poking around with this package and adjusting the different toggles and values in order to get the perfect camera behavior that I had in mind. I am very satisfied with the final result. If I would change anything is to probably make the rooms a little bit bigger so they fit better in the camera but that doesn't have to do with the camera settings.
 
 ___________
 
 Journal Entry 7, 10/13/2022, Joshua Vazquez Correa
 
 What have you learned from watching recent development in game & simulation development?
-* The Toys to Life model was one of the biggest innovations and gimmicks in game development back in the 2010s. These types of games would release with physical toys or figurines that are sold separately and with them you can safe data, get in-game content, or play as that certain character. These toys would use NFC (near field communication), RFID (radio frequency identification), or image recognition to interact with the game and gain access to the toy’s content. Some the biggest franchises and games for toys to life are Skylanders, Disney Infinity, Lego Dimensions, and many more. Although, probably due to demand for these types of games being so low, most if not all these games have been discontinued, with Nintendo Amiibo being an exception. With Amiibo, Nintendo wanted to make it so that the Amiibo would work in multiple games and doesn’t contain too content that wouldn’t be otherwise attained through normal means. This and their status as collectibles is probably the reason why Amiibo are still popular and are still being released.
 
-https://en.wikipedia.org/wiki/Toys-to-life#Beyblade_Burst_(2016-present)
 
 What have you learned on Unity?
-*
+
 
 What issues you encountered and how can we address them?
-* 
+
 
 ____________
 
