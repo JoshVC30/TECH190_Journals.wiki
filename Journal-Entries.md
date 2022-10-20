@@ -29,7 +29,7 @@ What have you learned on Unity?
 https://www.youtube.com/watch?v=_QnPY6hw8pA&t=522s
 
 What issues you encountered and how can we addressed them?
-* One issue I came across was that in the video tutorial the way the person made it the camera is supposed to have a slight smooth delay, but for some reason in my implementation the camera had no delay and only followed the characters exact spot. I went over the whole video multiple times and did everything as the tutorial did but nothing fixed the issue. This is why when I found out about Cinemachine and it was way more convenient because it didn't involve  scripting so I decided to work with that camera package instead.
+* One issue I came across was that in the video tutorial the way the person made it the camera is supposed to have a slight smooth delay, but for some reason in my implementation the camera had no delay and only followed the characters exact spot. I went over the whole video multiple times and did everything as the tutorial did but nothing fixed the issue. This is why when I found out about Cinemachine and it was way more convenient because it didn't involve scripting so I decided to work with that camera package instead.
 
 ______________
 
@@ -53,13 +53,17 @@ ___________
 Journal Entry 4, 9/22/2022, Joshua Vazquez Correa
 
 What have you learned from watching recent development in game & simulation development?
-* 
+* AR gaming technology is the new hottest thing in casual gaming. AR, or augmented reality, gaming is the mixing of gameplay, visuals, and sounds with the real world around you. This is different from VR because whereas in VR you are simulation a different reality in AR you are combining them by using the world around you. This can be achieved with your everyday smartphone or with dedicated AR glasses or headsets. One of the biggest and most profitable AR games to hit the market in recent years is Pokémon Go where you can walk around the real world and find and catch Pokémon wherever you go by looking through your phone camera. Some AR headsets include the discontinued Google Glass and the new to be released Meta Quest Pro, as well as a lot of other products.
+
+https://www.techtarget.com/whatis/definition/augmented-reality-gaming-AR-gaming
 
 What have you learned on Unity?
-*
+* I wanted to implement a different enemy AI type that would patrol a location going side to side. Although, I needed to learn how to do tis as it is a bit different from path-finding AI, so I found a tutorial to help me. It wasn’t too difficult. After placing the enemy sprite, I had to create a script that sets its movement speed and path and make so the sprite flips to face the right direction whenever it turns around. Then I made a collider box around the enemy so that every time it would collide with a wall or an edge it turns around.
+
+https://www.youtube.com/watch?v=rn3tCuGM688&list=PLBJrDiVI22pwnj34vY-2gYk9ci0jtQfKW&index=9 
 
 What issues you encountered and how can we address them?
-* 
+* I didn’t encounter many issues. One step that the tutorial had was to make the enemy a rigid body that the player could stand on, but I wanted the enemy to go through the player, so I skipped that. Also, I need to make it so that the enemy hurts the player whenever it is touched so I need to find out how to do that.
 
 ___________
 
