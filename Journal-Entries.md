@@ -70,7 +70,9 @@ ___________
 Journal Entry 5, 9/29/2022, Joshua Vazquez Correa
 
 What have you learned from watching recent development in game & simulation development?
-* 
+* Real time ray tracing could possibly be the biggest technological advancement in gaming rendering and simulation in both the software and hardware side. “Ray tracing is a method of graphics rendering that simulates the physical behavior of light.” Ray tracing makes it so that lighting in game environments looks much more realistic and with Nvidia’s RTX line of graphics cards you can render raytracing in real time. Nvidia’s real time ray tracing includes quite a number of other advancements including RTX Path Tracing, RTX Global Illumination, Direct Illumination, DLSS, Real-time Denoisers, and Micro-Mesh. All rendered in real time on the spot.
+
+https://developer.nvidia.com/rtx/ray-tracing
 
 What have you learned on Unity?
 *
