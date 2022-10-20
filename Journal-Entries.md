@@ -75,10 +75,12 @@ What have you learned from watching recent development in game & simulation deve
 https://developer.nvidia.com/rtx/ray-tracing
 
 What have you learned on Unity?
-*
+* In order to create a game map and levels for my game I learned how to do a Tile Palette and Tile Map. I found a tutorial video on YouTube that just happened to use the same background sprites as in my game. First, I would create a Tile Palette in Unity and then go to Sprite Editor and splice the sprite sheet so that I am able to pick out specific sprites from the sheet. This make the tile palette and lastly, to insert the sprites into the game I clicked on Tile Map and the I was able to just drag them into the game screen.
+
+https://www.youtube.com/watch?v=B1EOBIfPRMo&list=PLBJrDiVI22pwnj34vY-2gYk9ci0jtQfKW&index=11
 
 What issues you encountered and how can we address them?
-* 
+* Although, it was a little bit tricky to wrap my head around all the different steps and it takes a while to splice the sprites, I didn’t really encounter any major issues that couldn’t be resolved by going back on the video tutorial. One thing I would mention is that even though I made a Tile Palette and a Tile Map they are still just images and I still need to assign collisions and how they interact with the player which is in a different tutorial.
 
 ___________
 
