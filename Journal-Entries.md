@@ -92,9 +92,8 @@ What have you learned from watching recent development in game & simulation deve
 https://developer.nvidia.com/rtx/dlss
 
 What have you learned on Unity?
-* The Toys to Life model was one of the biggest innovations and gimmicks in game development back in the 2010s. These types of games would release with physical toys or figurines that are sold separately and with them you can safe data, get in-game content, or play as that certain character. These toys would use NFC (near field communication), RFID (radio frequency identification), or image recognition to interact with the game and gain access to the toy’s content. Some the biggest franchises and games for toys to life are Skylanders, Disney Infinity, Lego Dimensions, and many more. Although, probably due to demand for these types of games being so low, most if not all these games have been discontinued, with Nintendo Amiibo being an exception. With Amiibo, Nintendo wanted to make it so that the Amiibo would work in multiple games and doesn’t contain too content that wouldn’t be otherwise attained through normal means. This and their status as collectibles is probably the reason why Amiibo are still popular and are still being released.
 
-https://en.wikipedia.org/wiki/Toys-to-life#Beyblade_Burst_(2016-present)
+* For my game, because it is a Metroidvania inspired game with rooms within each level, I wanted to have a similar camera tracking as those type of games. In the past I messed around with camera tracking where the camera follows the player, but I also mentioned that I wasn’t really satisfied with the result and that I would try to learn a Unity package named Cinemachine to program the camera behaviors. I found a tutorial on YouTube that shows you how to make a camera that works just like the camera in the popular Metroidvania game Celeste. I followed this tutorial, and it was very helpful. I learned how create a collider that confines the camera to a specific room and how to create a script that transitions the camera from one room collider to another when the player crosses the colliders. This makes it so that the camera only focuses on the room the player is in and doesn’t show the next or the previous rooms.
 
 What issues you encountered and how can we address them?
 * I didn’t encounter any issues while implementing this and it was actually quite fun poking around with this package and adjusting the different toggles and values in order to get the perfect camera behavior that I had in mind. I am very satisfied with the final result. If I would change anything is to probably make the rooms a little bit bigger so they fit better in the camera but that doesn't have to do with the camera settings.
@@ -104,7 +103,9 @@ ___________
 Journal Entry 7, 10/13/2022, Joshua Vazquez Correa
 
 What have you learned from watching recent development in game & simulation development?
+* The Toys to Life model was one of the biggest innovations and gimmicks in game development back in the 2010s. These types of games would release with physical toys or figurines that are sold separately and with them you can safe data, get in-game content, or play as that certain character. These toys would use NFC (near field communication), RFID (radio frequency identification), or image recognition to interact with the game and gain access to the toy’s content. Some the biggest franchises and games for toys to life are Skylanders, Disney Infinity, Lego Dimensions, and many more. Although, probably due to demand for these types of games being so low, most if not all these games have been discontinued, with Nintendo Amiibo being an exception. With Amiibo, Nintendo wanted to make it so that the Amiibo would work in multiple games and doesn’t contain too content that wouldn’t be otherwise attained through normal means. This and their status as collectibles is probably the reason why Amiibo are still popular and are still being released.
 
+https://en.wikipedia.org/wiki/Toys-to-life
 
 What have you learned on Unity?
 
