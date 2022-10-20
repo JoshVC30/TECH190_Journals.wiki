@@ -95,6 +95,8 @@ What have you learned on Unity?
 
 * For my game, because it is a Metroidvania inspired game with rooms within each level, I wanted to have a similar camera tracking as those type of games. In the past I messed around with camera tracking where the camera follows the player, but I also mentioned that I wasn’t really satisfied with the result and that I would try to learn a Unity package named Cinemachine to program the camera behaviors. I found a tutorial on YouTube that shows you how to make a camera that works just like the camera in the popular Metroidvania game Celeste. I followed this tutorial, and it was very helpful. I learned how create a collider that confines the camera to a specific room and how to create a script that transitions the camera from one room collider to another when the player crosses the colliders. This makes it so that the camera only focuses on the room the player is in and doesn’t show the next or the previous rooms.
 
+https://www.youtube.com/watch?v=yaQlRvHgIvE&list=PLBJrDiVI22pwnj34vY-2gYk9ci0jtQfKW&index=13
+
 What issues you encountered and how can we address them?
 * I didn’t encounter any issues while implementing this and it was actually quite fun poking around with this package and adjusting the different toggles and values in order to get the perfect camera behavior that I had in mind. I am very satisfied with the final result. If I would change anything is to probably make the rooms a little bit bigger so they fit better in the camera but that doesn't have to do with the camera settings.
 
