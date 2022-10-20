@@ -85,7 +85,9 @@ ___________
 Journal Entry 6, 10/6/2022, Joshua Vazquez Correa
 
 What have you learned from watching recent development in game & simulation development?
-* 
+* DLSS, or Deep Learning Super Sampling, is one of the biggest technological developments in AI and gaming performance being pioneered by Nvidia. This new DLSS technology greatly amplifies gameplay performance by using AI to generate completely new frames, as well as gameplay visuals by using AI to reconstruct the images displaying much higher quality ones. What makes this so revolutionary is that with this technology because it is using AI software and not the graphic card’s actual hardware, DLSS can bypass the hardware’s limitations and make your gaming experience even more immersive, while also rendering in real time.
+
+https://developer.nvidia.com/rtx/dlss
 
 What have you learned on Unity?
 *
