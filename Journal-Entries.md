@@ -110,10 +110,12 @@ What have you learned from watching recent development in game & simulation deve
 https://en.wikipedia.org/wiki/Toys-to-life
 
 What have you learned on Unity?
+* In my game I want to be able to pause the game whenever I want to and be able to press buttons within that pause menu, but I don’t know how to that, so I looked up a tutorial. I found a quick 6-minute tutorial on YouTube that shows me how to do a simple pause overlay that stops the game and has button options you can click on. First, I create a Canvas object in Unity and add a Panel, and this is the pause menu will be. I then can design it however I want and add text and buttons. Now all I’ve created is an overlay that doesn’t really do anything, and the game is still running in the background, so I need to create a pause menu script. In this script I assign a button to pause the game, and while paused, the game time should stop, and I also assigned functions to each button. 
 
+https://www.youtube.com/watch?v=9dYDBomQpBQ
 
 What issues you encountered and how can we address them?
-
+* One issue that I encountered while working on the pause menu is that I couldn’t figure out how to add text or buttons. So, I went back in the video tutorials and there was a step that the tutorial skipped but he did mention that I needed to import something called “TMP Essentials” in order to use the TextMeshPro text and button. I am satisfied with how it turned out, but I would like to also add a Metroidvania style map to the pause menu so that the player can track their progress so I will need to find another tutorial that can teach me how to do that.
 
 ____________
 
