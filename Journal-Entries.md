@@ -122,7 +122,7 @@ ____________
 Journal Entry 8, 10/20/2022, Joshua Vazquez Correa
 
 What have you learned from watching recent development in game & simulation development?
-* In-game Microtransactions. "A microtransaction is a business model where users can purchase virtual items for small amounts of money. Microtransactions often appear in free-to-play games, meaning there is no cost to download the game, just a cost to buy the online virtual products."
+* In-game Microtransactions is the biggest thing in free-to-play casual mobile games and competitive esports games. "A microtransaction is a business model where users can purchase virtual items for small amounts of money. Microtransactions often appear in free-to-play games, meaning there is no cost to download the game, just a cost to buy the online virtual products." Most of the time what these games offer either cosmetic items or in-game currency that can be used in the in-game store. One of the most popular implementations of in-game transactions is the Battle Pass. A Battle Pass is a list of virtual products that are blocked behind a paywall. Although, once you pay for this pass you don't get immediate access to these products, you have to earn them by playing the game and earning enough experience points for each item. This is very popular with game developers because not only do they get money from the players, but they also gain more play time from the players making them more interested in buying other things they see in the game.
 
 https://www.investopedia.com/articles/investing/022216/how-microtransactions-are-evolving-economics-gaming.asp#:~:text=entirely%20from%20microtransactions.-,What%20Is%20a%20Microtransaction%3F,buy%20the%20online%20virtual%20products.
 
