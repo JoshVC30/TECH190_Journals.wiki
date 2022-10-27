@@ -133,3 +133,15 @@ https://www.youtube.com/watch?v=-GWjA6dixV4
 
 What issues you encountered and how can we address them?
 * All in all, because this process was so similar to how I did the pause menu, I didn't really encounter any issues while implementing the main menu. Although now that I created this main menu it made me want to make it so that the player is able to save their game while they are playing and be able to quit to the main menu and load a save file. So, I will look for a tutorial on how to do that.
+
+____________
+
+Journal Entry 9, 10/27/2022, Joshua Vazquez Correa
+
+What have you learned from watching recent development in game & simulation development?
+
+
+What have you learned on Unity?
+
+
+What issues you encountered and how can we address them?
