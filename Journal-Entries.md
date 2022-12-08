@@ -145,3 +145,27 @@ What have you learned on Unity?
 
 
 What issues you encountered and how can we address them?
+
+____________
+
+Journal Entry 10, 11/3/2022, Joshua Vazquez Correa
+
+What have you learned from watching recent development in game & simulation development?
+
+
+What have you learned on Unity?
+
+
+What issues you encountered and how can we address them?
+
+____________
+
+Journal Entry 9 , 10/27/2022, Joshua Vazquez Correa
+
+What have you learned from watching recent development in game & simulation development?
+
+
+What have you learned on Unity?
+
+
+What issues you encountered and how can we address them?
