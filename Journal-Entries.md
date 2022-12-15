@@ -142,10 +142,12 @@ What have you learned from watching recent development in game & simulation deve
 
 
 What have you learned on Unity?
+* Implementing the cameras update
 
+https://www.youtube.com/watch?v=yaQlRvHgIvE&list=PLBJrDiVI22pwnj34vY-2gYk9ci0jtQfKW&index=11
 
 What issues you encountered and how can we address them?
-
+* the issue was what I was trying to learn how to fix in this journal entry. As I added more cameras to the map the cameras kept bugging out so I had to completely overhaul and remake them from scratch.
 ____________
 
 Journal Entry 10, 11/3/2022, Joshua Vazquez Correa
@@ -154,10 +156,12 @@ What have you learned from watching recent development in game & simulation deve
 
 
 What have you learned on Unity?
+* enemy AI ray cast
 
+https://www.youtube.com/watch?v=2VX8uD_xUlM
 
 What issues you encountered and how can we address them?
-
+* I had an issue where the enemies Couldn't see the player after I added the new cameras. I later found out that it was a layering issue with the cameras that I had forgotten to change. Once I put the cameras in the right layer the enemies started working as they should.
 ____________
 
 Journal Entry 11 , 11/10/2022, Joshua Vazquez Correa
@@ -166,6 +170,51 @@ What have you learned from watching recent development in game & simulation deve
 
 
 What have you learned on Unity?
+* Player health system
 
+https://www.youtube.com/watch?v=vNL4WYgvwd8&list=PLBJrDiVI22pwnj34vY-2gYk9ci0jtQfKW&index=16
 
 What issues you encountered and how can we address them?
+* The green health bar doesn't really fit in with the look of the game so I might change it later so it fits in better.
+____________
+
+Journal Entry 12 , 11/17/2022, Joshua Vazquez Correa
+
+What have you learned from watching recent development in game & simulation development?
+
+
+What have you learned on Unity?
+* tile map editing
+
+https://www.youtube.com/watch?v=B1EOBIfPRMo&list=PLBJrDiVI22pwnj34vY-2gYk9ci0jtQfKW&index=9&t=68s
+
+What issues you encountered and how can we address them?
+* the issue was what I was trying to learn how to fix in this journal entry
+____________
+
+Journal Entry 13 , 12/1/2022, Joshua Vazquez Correa
+
+What have you learned from watching recent development in game & simulation development?
+
+
+What have you learned on Unity?
+* Check point system
+
+https://www.youtube.com/watch?v=VtbHjGcsXLE
+
+What issues you encountered and how can we address them?
+* needed to show something that would indicate to the player that they have passed through a checkpoint
+____________
+
+Journal Entry 14 , 12/8/2022, Joshua Vazquez Correa
+
+What have you learned from watching recent development in game & simulation development?
+
+
+What have you learned on Unity?
+* how to add background music
+
+https://www.youtube.com/watch?v=KOf3P5y19Bw
+
+What issues you encountered and how can we address them?
+* need to make the music loop
