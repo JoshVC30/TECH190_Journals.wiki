@@ -160,7 +160,7 @@ What issues you encountered and how can we address them?
 
 ____________
 
-Journal Entry 9 , 10/27/2022, Joshua Vazquez Correa
+Journal Entry 11 , 11/10/2022, Joshua Vazquez Correa
 
 What have you learned from watching recent development in game & simulation development?
 
