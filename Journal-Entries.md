@@ -139,7 +139,9 @@ ____________
 Journal Entry 9, 10/27/2022, Joshua Vazquez Correa
 
 What have you learned from watching recent development in game & simulation development?
+* Nvidia RTX 40 series released. This is the most powerful GPU series Nvidia has released to the general market. With this more powerful chip set developers are able to create and render even more graphically demanding games at quicker speeds. And players can have graphically demanding games look and run better than ever making an even stronger immersion with their favorite games.
 
+https://www.nvidia.com/en-us/geforce/news/rtx-40-series-graphics-cards-announcements/
 
 What have you learned on Unity?
 * Implementing the cameras update
@@ -147,13 +149,15 @@ What have you learned on Unity?
 https://www.youtube.com/watch?v=yaQlRvHgIvE&list=PLBJrDiVI22pwnj34vY-2gYk9ci0jtQfKW&index=11
 
 What issues you encountered and how can we address them?
-* the issue was what I was trying to learn how to fix in this journal entry. As I added more cameras to the map the cameras kept bugging out so I had to completely overhaul and remake them from scratch.
+* The issue was what I was trying to learn how to fix in this journal entry. As I added more cameras to the map the cameras kept bugging out so I had to completely overhaul and remake them from scratch.
 ____________
 
 Journal Entry 10, 11/3/2022, Joshua Vazquez Correa
 
 What have you learned from watching recent development in game & simulation development?
+* NVIDIA DLSS 3
 
+https://www.nvidia.com/en-us/geforce/news/rtx-40-series-graphics-cards-announcements/
 
 What have you learned on Unity?
 * enemy AI ray cast
